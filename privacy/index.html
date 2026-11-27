@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>學測教練 - 隱私權政策 (Privacy Policy)</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans TC", sans-serif;
+      line-height: 1.68;
+      color: #1f2937;
+      background-color: #f9fafb;
+      margin: 0;
+      padding: 24px 16px;
+    }
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 32px 28px;
+      border-radius: 12px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+    }
+    h1 {
+      font-size: 26px;
+      border-bottom: 2px solid #e5e7eb;
+      padding-bottom: 12px;
+      color: #111827;
+    }
+    h2 {
+      font-size: 18px;
+      margin-top: 24px;
+      color: #1f2937;
+    }
+    p, li {
+      font-size: 15px;
+      color: #374151;
+    }
+    .notice {
+      background-color: #eff6ff;
+      border-left: 4px solid #3b82f6;
+      padding: 12px 16px;
+      margin: 16px 0;
+      border-radius: 4px;
+    }
+    .footer {
+      margin-top: 36px;
+      font-size: 13px;
+      color: #6b7280;
+      text-align: center;
+      border-top: 1px solid #e5e7eb;
+      padding-top: 16px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>學測教練 隱私權政策</h1>
+    <p>版本：2.1.0 ｜ 最後更新日期：2026 年 11 月 27 日</p>
+
+    <div class="notice">
+      <strong>核心承諾：最小個資原則與本機隱私保護</strong><br>
+      學測教練致力於保護高中學生的隱私安全。我們不要求提供真實姓名、身分證字號或學校資訊；若您選用自備金鑰（BYOK）模式，您的 API 金鑰僅儲存於裝置端安全硬體區（Secure Storage），絕不會傳送至我們的伺服器。
+    </div>
+
+    <h2>1. 我們收集的資料</h2>
+    <ul>
+      <li><strong>帳號認證資訊</strong>：僅用於身分識別與多裝置同步的電子郵件地址（Email）。您可自由使用匿名稱呼。</li>
+      <li><strong>學習歷程與同步數據</strong>：您在 App 中產生的費曼學習總結、骨架筆記、作答紀錄、錯題本、自訂閃卡牌組與標籤，以及讀書計畫排程。此類數據用於實現手機與平板跨裝置無縫同步。</li>
+      <li><strong>官方點數代理與雙平台內購交易紀錄</strong>：當您選用官方點數代理或透過 Apple App Store／Google Play 購買點數時，我們會記錄內購收據驗證識別碼（<code>transaction_id</code>）、商品項目、微美金餘額及消費明細帳本（<code>ledger_journal</code>），用於防重放驗證、計費結算與帳務查詢。</li>
+      <li><strong>AI 內容檢舉與回報數據</strong>：當您主動送出題目勘誤或 AI 生成內容檢舉時，系統會傳送該段回應摘要與回報分類，以利後續品質審查。</li>
+    </ul>
+
+    <h2>2. 資料儲存與安全保護</h2>
+    <ul>
+      <li><strong>BYOK API 金鑰安全</strong>：學生自行填寫之 OpenAI 或 Anthropic API Key 存放於裝置端安全金鑰庫（Android EncryptedSharedPreferences / iOS Keychain），絕不參與雲端同步，亦不存入任何雲端日誌。</li>
+      <li><strong>傳輸與資料庫隔離</strong>：所有裝置與伺服器之間的通訊皆經由 HTTPS / TLS 加密傳輸，雲端資料庫全面啟用資料列層級安全（RLS）隔離各帳號資料。</li>
+    </ul>
+
+    <h2>3. 雙軌 AI 服務與跨境傳輸</h2>
+    <p>
+      本服務提供「自備金鑰（BYOK）」與「官方點數代理（Managed Proxy）」雙軌模式。當您使用 AI 批改、蘇格拉底追問、引導復盤或國寫閱卷功能時，您的輸入文本將透過加密通道傳送至所選或系統對接之 AI 模型供應商（如 OpenAI、Anthropic 或相容端點）進行推論處理；在官方點數代理模式下，伺服器僅透過盲管道轉發解題與批改所需上下文並紀錄實際 Token 用量，絕不會將您的個人帳號信箱傳送給 AI 模型供應商。
+    </p>
+
+    <h2>4. 帳號刪除、資料抹除與法定會計憑證留存</h2>
+    <p>
+      您隨時可在 App「我的」&rarr;「帳號中心」中選擇「徹底刪除帳號」。確認後，伺服器將即時透過級聯機制不可逆抹除您的帳號識別與所有雲端學習紀錄，並同步清空本機學習資料。<br>
+      惟依中華民國《商業會計法》第 38 條規定，微美金帳本（<code>ledger_journal</code>）中之金流憑證紀錄將於刪除帳號時透過伺服器端不可逆加鹽雜湊（SHA-256）假名化去識別後留存 5 年，與您的個人身分徹底脫鉤。
+    </p>
+
+    <h2>5. 法定個資權利與未成年人保護</h2>
+    <p>
+      依據中華民國《個人資料保護法》第三條規定，您得就個人資料行使查詢、閱覽、複製本、補充更正、停止蒐集利用及刪除之權利。若您為未滿 18 歲之未成年人，建議由法定代理人（家長或監護人）陪同閱讀本政策，法定代理人亦得代為行使上述權利。
+    </p>
+
+    <h2>6. 聯絡我們</h2>
+    <p>
+      若您對本隱私權政策、個資權利行使或點數帳務有任何疑問，歡迎透過 App 內回報通道或寄信至官方客服信箱：<a href="mailto:support@examcoach.tw">support@examcoach.tw</a>（主旨請註明「個資權利行使」或「點數帳務諮詢」），我們將於法定 30 日內完成核驗並回覆。
+    </p>
+
+    <div class="footer">
+      &copy; 2026 學測教練團隊 (ExamCoach). All rights reserved.
+    </div>
+  </div>
+</body>
+</html>
